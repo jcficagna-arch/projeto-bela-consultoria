@@ -1,0 +1,152 @@
+/* Reset e estilo global */
+* {
+    font-family:'inter';
+    margin: 0;
+}
+
+#logo {
+    width: 150px;       /* ajusta tamanho menor */
+    margin-left: 10px; /* opcional: bordas arredondadas */
+    margin-top: 20px;
+}
+
+#titulo-menusuperior {
+    margin-left: 300px;
+    margin-top: 40px;
+    color: #e7ebee; /* azul escuro para o título */
+    font-size: 2.5em;
+    text-align: center;
+}
+#texto-menuinferior {
+    margin-left: 300px;
+    margin-top: 25px;
+    color: #e2e5e9; /* azul escuro para o subtítulo */
+    font-size: 1.2em;
+    padding-bottom: 100px;
+    text-align: center;
+}
+#menusuperior{
+    background-image: url(imagens/fundo-menusuper2.jpeg);
+    color: aliceblue;
+}
+
+#menuinformacional{
+    background-color: #EAEACE50; /* cinza claro com transparência */
+    
+}
+#menuinformacional{
+    background-color: #EAEACE50; /* cinza claro com transparência */
+    display:grid;
+    grid-auto-flow: column;
+    columns: auto;
+}
+
+.icone{
+    width: 100px;
+    margin: 15px 0px 30px 50px; /* margem superior, direita, inferior e esquerda */
+    padding: 15px;
+    display:grid;
+    grid-auto-flow: column;
+    columns: auto;
+}
+
+#secaovideo{
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+}
+
+.textoinformativo{
+    display: flex;
+    align-items: center;
+}
+
+#titulovideo {
+       color: #247ba0; /* azul escuro para o título */
+       margin:50px;
+    }
+
+#video{
+    margin: 50px 25px 50px 100px;
+}
+
+#carrossel{
+    background-color:#247ba0;
+    padding: 50px;
+}
+
+#titulo-carrossel{
+    color:white;
+    text-align: center;
+    font-size: 25px;
+}
+
+#div-cards{
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* espaço entre os cards */
+    margin-top: 30px;
+}
+
+.card{
+    margin-left: 50px;
+}
+
+#seta-esquerda{
+    display: none; /* esconde a seta esquerda inicialmente */
+    cursor: pointer;
+}
+
+#seta-direita {
+    cursor: pointer;
+}
+
+#tecnologia{
+   display: none; /* esconde o card de tecnologia inicialmente */
+}
+
+.seta{
+    margin-top: 30%;
+}
+#formulario{
+    text-align: center;
+}
+
+#titulo-formulario{
+    font-size: 25px;
+    color: #383838; /* azul escuro para o título */
+    margin: 25px;
+}
+
+input{
+    width: 400px;
+    height: 40px;
+    background: #EAEACE50; /* cinza claro com transparência */
+    margin: 20px;
+    border: 0px;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+button{
+    width: 250px;
+    height: 40px;
+    background-color: #247ba0; /* azul escuro para o botão */
+    color: #EAEACE50; /* texto branco para o botão */
+    border: 0px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 50px;
+    font-weight: bolder;
+}
+
+button:hover{
+    background-color: #318fb8; /* cor mais escura para o hover */
+    color: white; /* texto branco para o hover */
+    transform: translateY(-7px) scale(1.05); /* leve elevação e aumento no hover */
+    box-shadow: 0px 15px 20px rgba(10, 6, 29, 0.3); /* sombra para dar destaque no hover */
+    transition: 0.5s;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title> Bela Consultoria </title>
+</head>
+<body>
+    <!-- Menu Superior -->
+    <div id="menusuperior">
+         <a href="http://www.linkedin.com/in/jorge-rodrigo-d-6a3955237/"> <img src="imagens/bela1.png" id="logo" alt="Bela Consultoria Logo">
+         </a>
+        <h1 id="titulo-menusuperior"> BELA CONSULTORIA <br> </h1>
+        <p id="texto-menuinferior"> A BELA Consultoria é especializada em Engenharia da Manutenção Industrial,focada em aumentar a<br> 
+            confiabilidade e o desempenho de ativos.<br>
+            Atua com soluções técnicas avançadas, integrando tecnologia, análise preditiva e melhores práticas<br>
+            de engenharia.<br>
+            Possui experiência em diversos setores, com ênfase na redução de falhas e otimização de custos.<br>
+            Oferece serviços como PCM, análise de falhas, inspeções técnicas e inovação com IoT e IA. <br>
+            Seu compromisso é entregar resultados com excelência, eficiência e soluções personalizadas. <br>
+        </p>
+    </div>
+    <!-- Título do menu informacional -->
+   
+    <!-- Menu Informacional -->
+   <div id="menuinformacional">
+        <p class="textoinformativo"> <img src="icone/maquina.png" class="icone" id="maquina" alt="Máquina">Laudo-Veículos e Máquinas Pesadas</p>
+        <p class="textoinformativo"> <img src="icone/nr12.png" class="icone" id="nr12" alt="NR12">NR-12 </p>
+        <p class="textoinformativo"> <img src="icone/pmco.png" class="icone" id="pmco" alt="Automação">PMOC</p>
+        <p class="textoinformativo"> <img src="icone/nr13.png" class="icone" id="nr13" alt="NR13">NR-13</p>
+        <p class="textoinformativo"> <img src="icone/exautao.png" class="icone" id="exautao" alt="Exaustão">Exaustão e Cozinhas Industriais</p>
+        <p class="textoinformativo"> <img src="icone/parque.png" class="icone" id="parque" alt="Brinquedos">Brinquedos de Parques de Diversão e Playgrounds</p>
+        <p class="textoinformativo"> <img src="icone/estruturas.png" class="icone" id="estruturas" alt="Estruturas">Estruturas Metálicas e Dispositivos de Içamento</p>
+   </div>
+
+   <!--SEÇÃO DE VÍDEO-->
+    <div id="secaovideo">
+        <iframe id="video" width="502" height="283" src="https://www.youtube.com/embed/Ikvs6B2591M" title="Veja o que é iot, a internet das coisas!!!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div>
+        <h1 id="titulovideo"> 
+            A Nova Era da Manutenção Industrial <br>
+            Começa com Dados Inteligentes
+        </h1> <br>
+        <p id="textovideio">
+            Na BELA Consultoria em Engenharia da Manutenção Industrial,somos a ponte entre a performance<br>
+            atual dos seus ativos e o seu potencial máximo. Atuamos como parceiros estratégicos para <br>
+            transformar a manutenção em um investimento em produtividade e confiabilidade, não apenas um custo.<br><br>
+            Transformar dados brutos de sistemas de manutenção (CMMS/ERP) em informações estratégicas e visuais,<br> 
+            permitindo o acompanhamento eficiente da performance da manutenção por meio de dashboards, <br>
+            indicadores (KPIs) e ferramentas de Business Intelligence como o Power BI.
+        </p>
+    </div>
+</div>
+
+<!-- Carrossel de Imagens -->
+<div id="carrossel">
+    <h1 id="titulo-carrossel"> Conheça nossos Serviços </h1>
+    <!--divisão do carrossel-->
+    <div id="div-cards">
+        <img id="seta-esquerda"  onclick="RolarParaEsquerda()" class="seta" src="./icone/seta-esquerda.svg" alt="">
+        <img id="dashboard" class="card" src="./cards/dashboard .svg" alt=""> 
+        <img id="auditoria" class="card" src="./cards/auditoria.svg" alt="">
+        <img id="tecnologia" class="card" src="./cards/tecnologia.svg" alt="">
+        <img id="seta-direita" onclick="RolarParaDireita()" class="seta" src="./icone/seta-direita.svg" alt="">
+    </div>
+</div>
+    
+    <!--FORMULARIO DE ACESSO-->
+    <div id="formulario">
+        <h1 id="titulo-formulario"> Agende uma conversa Estratégica </h1>
+        <form action="https://api.sheetmonkey.io/form/mxT7R1kYXPYGNZsijJBTq8" method="POST">
+            <input type="text" id="nome" name="nome" placeholder="Nome Completo" required><br>
+            <input type="email" id="email" name="email" placeholder="E-mail" required><br>
+            <input type="number" id="telefone" name="telefone" placeholder="Phone" required><br>
+            <textarea name="mensagem" id="mensagem" placeholder="Como podemos ajudar?" rows="10" cols="54"></textarea><br><br>
+            <input type="hidden" name="Created" value="x-sheetmonkey-current-date-time" />
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</div>
+
+</div>
+<div id="rodape">
+    <p id="texto-rodape"> © 2025 BELA Consultoria. Todos os direitos reservados. </p>
+</div>
+
+       <script src="indx.js"></script> 
+</body>
+</html>
